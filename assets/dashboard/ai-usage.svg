@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="245" viewBox="0 0 864 245" role="img" aria-labelledby="title description">
+  <title id="title">AI usage on Tokscale</title>
+  <desc id="description">75,685,081,983 lifetime tokens, 9,669 lifetime sessions, 135 active days in the past year, and 94.8% cache reads. Tokscale update: 07 DEC 2026 UTC.</desc>
+  <rect x="1" y="1" width="862" height="243" rx="13" fill="#1b1c20" stroke="#484349" stroke-width="2"/>
+  <text x="28" y="40" fill="#ffac6d" font-family="system-ui, sans-serif" font-size="24" font-weight="700">AI USAGE</text>
+  <text x="832" y="40" text-anchor="end" fill="#c9beaf" font-family="monospace" font-size="14">TOKSCALE / 07 DEC 2026</text>
+  <g fill="#232328" stroke="#4a4147">
+    <rect x="28.5" y="62.5" width="260" height="93" rx="8"/>
+    <rect x="300.5" y="62.5" width="260" height="93" rx="8"/>
+    <rect x="572.5" y="62.5" width="260" height="93" rx="8"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="40" font-weight="700">
+    <text x="42" y="104" fill="#ffac6d">75.7B</text>
+    <text x="314" y="104" fill="#c9baf5">9,669</text>
+    <text x="586" y="104" fill="#a4e6ce">135</text>
+  </g>
+  <g fill="#f2e9d8" font-family="monospace" font-size="19">
+    <text x="42" y="142">Lifetime tokens</text>
+    <text x="314" y="142">Lifetime sessions</text>
+    <text x="586" y="142">Active days (1y)</text>
+  </g>
+  <rect x="28" y="179" width="808" height="12" rx="6" fill="#544c50"/>
+  <rect x="28" y="179" width="765.65" height="12" rx="6" fill="#ffac6d"/>
+  <g font-family="monospace" font-size="18">
+    <text x="28" y="218" fill="#ffac6d">94.8% cache reads</text>
+    <text x="834" y="218" text-anchor="end" fill="#c9beaf">Share of tracked tokens</text>
+  </g>
+</svg>

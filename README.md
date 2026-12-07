@@ -21,11 +21,16 @@ I build software with long-running AI agents. My work focuses on what happens be
 
 ## Workbench
 
-[![AI usage, Tokscale snapshot for December 2026: 68.8 billion lifetime tokens, 8,903 lifetime sessions, 133 active days in the past year and 94.6 percent cache reads.](assets/dashboard/ai-usage.png)](https://tokscale.ai/u/Misty4119)
+[![AI usage on Tokscale: lifetime tokens, lifetime sessions, active days in the past year, and cache-read share.](assets/dashboard/ai-usage.svg)](https://tokscale.ai/u/Misty4119)
 
-[![GitHub activity heatmap. 143 active days on the public profile calendar from December 7, 2025 through December 6, 2026.](assets/dashboard/github-activity.png)](https://github.com/Misty4119)
+<a href="https://github.com/Misty4119">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/dashboard/github-activity.png">
+    <img src="https://raw.githubusercontent.com/Misty4119/Misty4119/output/github-contribution-grid-snake-dark.svg" alt="A snake traverses my GitHub contribution calendar." width="864">
+  </picture>
+</a>
 
-December 2026 snapshots. The token total includes cache reads. The calendar reflects contributions shown on my public GitHub profile.
+Tokscale refreshes weekly and includes cache reads. The contribution animation refreshes daily.
 
 ## Projects
 

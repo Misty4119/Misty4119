@@ -1,13 +1,19 @@
-name: Generate Snake Animation
+name: Refresh contribution snake
 
 on:
   schedule:
-    # 每天 UTC 00:00 (台灣時間 08:00) 自動更新一次
-    - cron: "0 0 * * *"
+    # Daily at 08:17 in Taiwan (UTC+8).
+    - cron: "17 0 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+    paths:
+      - .github/workflows/snake.yml
+      - scripts/frame-snake.py
+
+concurrency:
+  group: contribution-snake
 
 permissions:
   contents: write
@@ -19,20 +25,23 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Generate GitHub Contribution Grid Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#161b22,#075985,#0284c7,#38bdf8,#7dd3fc
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#87d7eb&color_dots=#33353b,#34574e,#45816c,#72b499,#a4e6ce
+
+      - name: Apply Workbench frame
+        run: python3 scripts/frame-snake.py dist/github-contribution-grid-snake-dark.svg
 
       - name: Deploy SVG to Output Branch
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
+          keep_files: true
           commit_message: "chore: update snake animation [skip ci]"
