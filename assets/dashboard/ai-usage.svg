@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="864" height="245" viewBox="0 0 864 245" role="img" aria-labelledby="title description">
   <title id="title">AI usage on Tokscale</title>
-  <desc id="description">97,634,988,763 lifetime tokens, 11,728 lifetime sessions, 141 active days in the past year, and 95.2% cache reads. Tokscale update: 14 DEC 2026 UTC.</desc>
+  <desc id="description">117,005,554,532 lifetime tokens, 12,646 lifetime sessions, 144 active days in the past year, and 95.6% cache reads. Tokscale update: 17 DEC 2026 UTC.</desc>
   <rect x="1" y="1" width="862" height="243" rx="13" fill="#1b1c20" stroke="#484349" stroke-width="2"/>
   <text x="28" y="40" fill="#ffac6d" font-family="system-ui, sans-serif" font-size="24" font-weight="700">AI USAGE</text>
-  <text x="832" y="40" text-anchor="end" fill="#c9beaf" font-family="monospace" font-size="14">TOKSCALE / 14 DEC 2026</text>
+  <text x="832" y="40" text-anchor="end" fill="#c9beaf" font-family="monospace" font-size="14">TOKSCALE / 17 DEC 2026</text>
   <g fill="#232328" stroke="#4a4147">
     <rect x="28.5" y="62.5" width="260" height="93" rx="8"/>
     <rect x="300.5" y="62.5" width="260" height="93" rx="8"/>
     <rect x="572.5" y="62.5" width="260" height="93" rx="8"/>
   </g>
   <g font-family="system-ui, sans-serif" font-size="40" font-weight="700">
-    <text x="42" y="104" fill="#ffac6d">97.6B</text>
-    <text x="314" y="104" fill="#c9baf5">11,728</text>
-    <text x="586" y="104" fill="#a4e6ce">141</text>
+    <text x="42" y="104" fill="#ffac6d">117.0B</text>
+    <text x="314" y="104" fill="#c9baf5">12,646</text>
+    <text x="586" y="104" fill="#a4e6ce">144</text>
   </g>
   <g fill="#f2e9d8" font-family="monospace" font-size="19">
     <text x="42" y="142">Lifetime tokens</text>
@@ -20,9 +20,9 @@
     <text x="586" y="142">Active days (1y)</text>
   </g>
   <rect x="28" y="179" width="808" height="12" rx="6" fill="#544c50"/>
-  <rect x="28" y="179" width="769.26" height="12" rx="6" fill="#ffac6d"/>
+  <rect x="28" y="179" width="772.06" height="12" rx="6" fill="#ffac6d"/>
   <g font-family="monospace" font-size="18">
-    <text x="28" y="218" fill="#ffac6d">95.2% cache reads</text>
+    <text x="28" y="218" fill="#ffac6d">95.6% cache reads</text>
     <text x="834" y="218" text-anchor="end" fill="#c9beaf">Share of tracked tokens</text>
   </g>
 </svg>
